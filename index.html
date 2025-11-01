@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Karol Julieth González García</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><i class="fas fa-user-circle"></i> CV Profesional</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#referencias">Referencias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="viewMessages(); return false;">Mensajes</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Container Principal -->
+    <div class="main-container">
+        <!-- Header Profile -->
+        <div class="profile-header">
+            <div class="profile-img-container">
+                <img src="./assets/img_hv.jpg" alt="Karol Julieth González García">
+            </div>
+            <div class="profile-info">
+                <h1>Karol Julieth González García</h1>
+                <p class="subtitle">Técnico en Programación de Software</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>312 515 6797</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>karolgar2307@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Cra 68c #2a-47, Bogotá</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Habilidades -->
+                <div class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-code"></i>
+                        Habilidades Técnicas
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML & CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Java</span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Microsoft Excel</span>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Inglés</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Habilidades Blandas -->
+                <div class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-heart"></i>
+                        Habilidades Blandas
+                    </h3>
+                    <div class="card-custom">
+                        <ul style="list-style: none; padding: 0;">
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Empatía</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Serenidad</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Carisma</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Responsabilidad</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Comunicación efectiva</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Resolución de problemas</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Atención al detalle</li>
+                            <li><i class="fas fa-check-circle" style="color: #0f4425; margin-right: 10px;"></i>Creatividad</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <!-- Sobre Mí -->
+                <section id="sobre-mi" class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-user"></i>
+                        Sobre Mí
+                    </h2>
+                    <p class="about-text">
+                        Soy una estudiante de Programación de Software con una visión de próximamente lograr ejercer mi conocimiento. 
+                        Cuento con cualidades como la empatía, serenidad, carisma y responsabilidad. Tengo conocimiento de idiomas, 
+                        específicamente Inglés, manejo la herramienta Excel con eficacia, comprendo los lenguajes HTML, JavaScript y CSS, 
+                        y estoy ampliando mis conocimientos en Java y Python. Destaco en el área de las matemáticas y las artes.
+                    </p>
+                    <p class="about-text">
+                        Soy muy hábil en la comunicación tanto escrita como verbal, lo que facilita una interacción efectiva. 
+                        Esto lo respaldan algunos meses de experiencia en el área comercial.
+                    </p>
+                </section>
+
+                <!-- Educación -->
+                <section id="educacion" class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        Educación
+                    </h2>
+                    
+                    <div class="card-custom">
+                        <h4>Tecnólogo en Programación de Software</h4>
+                        <span class="date">2024 - Actualidad</span>
+                        <p><strong>Universidad Uninpahu</strong></p>
+                        <p>Enfoque en diseño y análisis de algoritmos, lenguajes de programación, arquitectura de computadores, 
+                        pensamiento matemático, idioma extranjero y lingüística.</p>
+                    </div>
+
+                    <div class="card-custom">
+                        <h4>Técnico en Programación de Software</h4>
+                        <span class="date">2024 - Actualidad</span>
+                        <p><strong>SENA</strong></p>
+                        <p>Habilidades en lenguajes de programación (Python, JavaScript, HTML), interacción en lengua inglesa, 
+                        física, hábitos saludables, cultura emprendedora y comunicación asertiva.</p>
+                    </div>
+
+                    <div class="card-custom">
+                        <h4>Curso de Diseño de Páginas Web</h4>
+                        <span class="date">2024</span>
+                        <p><strong>SENA</strong></p>
+                        <p>HTML, JavaScript y CSS. Desarrollo de habilidades como atención a los detalles, creatividad, 
+                        comunicación, resolución de problemas y conocimiento de SEO.</p>
+                    </div>
+
+                    <div class="card-custom">
+                        <h4>Curso de Informática</h4>
+                        <span class="date">2024</span>
+                        <p><strong>SENA</strong></p>
+                        <p>Microsoft Word, Excel e Internet. Enfoque principal en Excel con aprendizaje profundo.</p>
+                    </div>
+
+                    <div class="card-custom">
+                        <h4>Bachiller Académico</h4>
+                        <span class="date">2023</span>
+                        <p><strong>Colegio Marsella I.E.D</strong></p>
+                    </div>
+                </section>
+
+                <!-- Experiencia -->
+                <section id="experiencia" class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-briefcase"></i>
+                        Experiencia Laboral
+                    </h2>
+                    
+                    <div class="card-custom">
+                        <h4>Asistente Comercial</h4>
+                        <span class="date">2023 - 2024</span>
+                        <p><strong>Calcomanías y Logos NG</strong></p>
+                        <ul>
+                            <li>Recibir clientes y asesorarlos en sus necesidades</li>
+                            <li>Mantener la caja, recibiendo pagos en efectivo</li>
+                            <li>Recepción de clientes y proveedores</li>
+                            <li>Atención al cliente personalizada</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Referencias -->
+                <section id="referencias" class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-users"></i>
+                        Referencias
+                    </h2>
+                    
+                    <table class="table-custom">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Profesión</th>
+                                <th>Tipo</th>
+                                <th>Teléfono</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Nelson González Reyes</td>
+                                <td>Comerciante</td>
+                                <td>Familiar</td>
+                                <td>+57 321 227 7737</td>
+                            </tr>
+                            <tr>
+                                <td>Yeimy García Díaz</td>
+                                <td>Oficios Varios</td>
+                                <td>Familiar</td>
+                                <td>+57 314 340 78 35</td>
+                            </tr>
+                            <tr>
+                                <td>Carolina Portillo</td>
+                                <td>Auxiliar de Odontología</td>
+                                <td>Personal</td>
+                                <td>+57 314 384 39 22</td>
+                            </tr>
+                            <tr>
+                                <td>Alicia Ruiz</td>
+                                <td>-</td>
+                                <td>Personal</td>
+                                <td>313 329 9087</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Formulario de Contacto -->
+                <section id="contacto" class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-envelope"></i>
+                        Formulario de Contacto
+                    </h2>
+                    
+                    <div class="alert-custom alert-success" id="successAlert">
+                        ¡Mensaje enviado exitosamente! Los datos han sido guardados.
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="nombre">Nombre Completo *</label>
+                                <input type="text" id="nombre" name="nombre" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" class="form-control">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="asunto">Asunto *</label>
+                                <input type="text" id="asunto" name="asunto" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" class="form-control" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-custom">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Karol Julieth González García. Todos los derechos reservados.</p>
+            <p>Técnico en Programación de Software | SENA & Universidad Uninpahu</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <script src=".//assets/scripts.js"></script>
+</body>
+</html>
